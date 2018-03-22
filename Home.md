@@ -10,12 +10,13 @@
 _(under construction)_
 
 
+.
 ***
 ### High School Trigonometry Projects
 _(under construction)_
 
 
-
+.
 ***
 ### High School Geometry Projects
 _(under construction)_
