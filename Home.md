@@ -1,8 +1,7 @@
 ### College Calculus Projects
 **Here are a couple of Math Projects that worked well with my Calculus 2 and 3 students:**
 
-[A Calculus 1 project that introduces derivatives and instantaneous velocity]
-(https://github.com/ke5urh/my_math_artifacts/blob/master/Project_CarSpeed.pdf)
+[A Calculus 1 project that introduces derivatives and instantaneous velocity](https://github.com/ke5urh/my_math_artifacts/blob/master/Project_CarSpeed.pdf)
 
 [A Calculus 2 project that connects the second (time) derivative with kinetic energy](https://github.com/ke5urh/my_math_artifacts/blob/master/Project_BallisticsAnalysis.pdf)
 
