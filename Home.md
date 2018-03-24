@@ -1,5 +1,5 @@
 ### Calculus Projects
-**Here are a couple of Math Projects that worked well with my Calculus 2 and 3 students:**
+**Here are a few projects that worked well with my Calculus students:**
 
 [A Calculus 1 project that introduces derivatives and instantaneous velocity](https://github.com/ke5urh/my_math_artifacts/blob/master/Project_CarSpeed.pdf)
 
