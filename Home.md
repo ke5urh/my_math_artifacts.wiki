@@ -5,7 +5,7 @@ Here are a few projects that worked well with my students in the past.  After ma
 
 [A Calculus 1 project that introduces derivatives and instantaneous velocity](https://github.com/ke5urh/my_math_artifacts/blob/master/Project_CarSpeed.pdf)
 
-[A Calculus 2 project that connects the second (time) derivative with kinetic energy](https://github.com/ke5urh/my_math_artifacts/blob/master/Project_BallisticsAnalysis.pdf)
+[A Calculus 2 project that connects math (second derivative) with physics (kinetic energy)](https://github.com/ke5urh/my_math_artifacts/blob/master/Project_BallisticsAnalysis.pdf)
 
 [A Calculus 3 project that requires vector calculus to optimize a 3-D cost function](https://github.com/ke5urh/my_math_artifacts/blob/master/Project_TerrainNavigation.pdf)
 
